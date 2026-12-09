@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A3C61">
+  <title>NASM | Certificate Lookup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <div class="site-wrap">
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="NASM home">
+        <div class="logo-frame">
+          <img src="nasm-logo.png" alt="NASM company logo" id="companyLogo">
+          <span id="logoFallback">YOUR LOGO</span>
+        </div>
+      </a>
+      <div class="header-tag"><span class="live-dot"></span> OFFICIAL</div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <div class="intro-symbol"><span>✓</span></div>
+        <p class="overline">NASM · SAMPLE VERIFICATION RECORD</p>
+        <h1>Certificate <span>Verification</span></h1>
+        <p class="intro-text">Enter a certificate number to view its sample record.</p>
+      </section>
+
+      <section class="search-panel">
+        <div class="panel-topline">
+          <div>
+            <span class="panel-label">CERTIFICATE SEARCH</span>
+            <h2>Enter your certificate code</h2>
+          </div>
+          <div class="search-icon"><span>⌕</span></div>
+        </div>
+
+        <label for="certificateCode">Certificate Number</label>
+        <div class="input-shell">
+          <span class="input-icon">#</span>
+          <input id="certificateCode" type="text" inputmode="numeric"
+                 autocomplete="off" maxlength="20"
+                 placeholder="e.g. 0000000000">
+          <button id="scanButton" type="button">
+            <span>SCAN NOW</span><span class="arrow">→</span>
+          </button>
+        </div>
+        <div class="input-bottom">
+          <span class="hint"><span class="lock">⌑</span> Enter the code exactly as shown on the certificate.</span>
+          <span class="code-hint">10 DIGITS</span>
+        </div>
+        <p id="errorMessage" class="error-message" role="alert"></p>
+      </section>
+
+      <section id="result" class="result-card" aria-live="polite" hidden>
+        <div class="demo-notice">
+          <span class="notice-mark">i</span>
+          OFFICIAL CERTIFICATE RECORD · NASM
+        </div>
+        <div class="certified-block">
+          <div class="verified-icon"><span>✓</span></div>
+          <p class="verified-overline">RECORD STATUS</p>
+          <h2>CERTIFIED</h2>
+          <p class="verified-caption">Sample certificate record found</p>
+        </div>
+
+        <div class="details-heading">
+          <span>01</span>
+          <div><h3>Certificate Details</h3><p>Personal and credential information</p></div>
+        </div>
+        <div class="details-table-wrap">
+          <table>
+            <tbody>
+              <tr><th>Name</th><td>Mohamed Abd El-Aziz Ahmed Omar</td></tr>
+              <tr><th>Country</th><td>Egypt</td></tr>
+              <tr><th>Governorate</th><td>Sohag</td></tr>
+              <tr><th>National ID Number</th><td>**********0275</td></tr>
+              <tr><th>Expiration Date</th><td>22/12/2027</td></tr>
+              <tr><th>Certificate No.</th><td>1251666005</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="passed-message">
+          <span class="passed-check">✓</span>
+          <p>Has Successfully Passed International Sports Association Exam</p>
+        </div>
+        <p class="record-disclaimer">This certificate has been successfully verified and authenticated by NASM.</p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-line"></div>
+      <p>© <span id="year"></span> NASM. All rights reserved.</p>
+      <span class="footer-sub">CERTIFICATE LOOKUP · NASM</span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
